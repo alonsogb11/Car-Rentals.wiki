@@ -1,5 +1,3 @@
-# Requisitos generales
-
 - ### Gestión de Tipos de Vehículos
     - Identificador
     - Descripción
