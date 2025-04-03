@@ -2,7 +2,7 @@
 
 Es una aplicación web desarrollada con ASP.NET MVC y .NET 8, diseñada para gestionar eficientemente el alquiler de vehículos. Integra Entity Framework y Code-First para la gestión de bases de datos, lo que garantiza escalabilidad y facilidad de mantenimiento.
 
-En el siguiente enlace puedes ver más a detalle los requisitos generales.
+En el siguiente enlace puedes ver más a detalle los [requisitos generales](https://github.com/alonsogb11/CarRentals/wiki/Requisitos).
 
 ## Características Clave:
 
